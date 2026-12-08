@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La famille Furtado</title>
+<meta name="claude:search" content="Histoire de la famille Furtado, juifs sépharades de Lisbonne installés à Saint-Esprit près de Bayonne après le tremblement de terre de 1755. Portraits encadrés de Joseph, Abraham, Rachel, Cécile et Auguste Furtado, arbre généalogique, biographies et bibliographie. Version française.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<style>
+/* VOICE formal, quiet heritage booklet
+   IDEA a museum room guide: gilt-framed portraits on a green gallery wall, labels beneath
+   PICTURE the family's five portraits hung in a row as the first screen
+   COLOUR white paper, gallery green #1f3a2e wall, gilt #b08a3e frames, ink #15201b
+   TYPE Cormorant Garamond for names, Source Serif 4 for reading
+   LAYOUT green wall band with title and portraits; below, one reading column with portraits set beside their sections; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101814);--ink:light-dark(#15201b,#e9ece6);--soft:light-dark(#55625b,#a9b5ad);--wall:light-dark(#1f3a2e,#0b1410);--gilt:light-dark(#b08a3e,#c9a45a);--rule:light-dark(#dfe3dc,#26332c);--tint:light-dark(#f3f6f1,#16221c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wall{background:var(--wall);color:#f1ede2}
+.wrap{max-width:1100px;margin:0 auto}
+.wall h1{font-size:clamp(40px,7vw,64px);color:#f6f1e4}
+.lang{display:flex;justify-content:flex-end;gap:6px;font-size:14px;margin-bottom:10px;color:#d6d9cf}
+.lang a{color:#f6f1e4;text-decoration:none;border-bottom:1px solid var(--gilt);padding-bottom:1px}
+.lang span{opacity:.7}
+.poster{margin:16px 0 0;font-size:16px;color:#d6d9cf}.poster a{color:#f6f1e4;border-bottom:1px solid var(--gilt);text-decoration:none;margin-right:6px}
+.lede{max-width:58ch;margin:14px 0 0;color:#d6d9cf;font-size:17px}
+.hang{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,2vw,26px);margin-top:clamp(24px,4vw,44px);align-items:end}
+.hang a{color:inherit;text-decoration:none}
+.frame{padding:6px;background:linear-gradient(150deg,#e2c47e,#8a6526 55%,#c9a45a);box-shadow:0 10px 18px -8px rgba(0,0,0,.6)}
+.frame img{width:100%;aspect-ratio:4/5;object-fit:cover;outline:2px solid #3b2a10}
+.hang .lab{margin-top:10px;font-size:14px;line-height:1.3;color:#e6e2d4}
+.hang .lab b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;font-weight:600;color:#fff}
+.hang a:hover .lab b,.hang a:focus-visible .lab b{text-decoration:underline;text-decoration-color:var(--gilt)}
+nav.scroll{display:flex;gap:6px 18px;flex-wrap:wrap;max-width:1100px;margin:0 auto;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);font-size:15px}
+nav a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+nav a:hover,nav a:focus-visible{border-color:var(--gilt)}
+main{max-width:1100px;margin:0 auto}
+section{display:grid;grid-template-columns:minmax(0,1fr);gap:8px 48px;padding-block:clamp(26px,4vw,48px);border-bottom:1px solid var(--rule)}
+section.has-pic{grid-template-columns:minmax(0,260px) minmax(0,1fr)}
+section h2{font-size:clamp(32px,4.4vw,44px);margin-bottom:8px}
+section p{margin:0 0 14px;max-width:66ch}
+.facts{margin:0 0 16px;font-weight:600;line-height:1.5}
+.cap{font-size:14px;line-height:1.4;color:var(--soft);margin-top:10px}
+.cap b{display:block;color:var(--ink);font-size:15px}
+figure{margin:0}
+.side .frame{max-width:260px}
+@media(min-width:760px){.side{position:sticky;top:20px;align-self:start}}
+ul.kids{margin:0 0 16px;padding-left:1.2em}
+blockquote{margin:6px 0 14px;padding:4px 0 4px 18px;border-left:3px solid var(--gilt);font-style:italic;max-width:62ch}
+blockquote footer{font-style:normal;color:var(--soft);font-size:15px;margin-top:6px}
+.tree{background:var(--tint);border-radius:4px;padding:clamp(18px,3vw,30px);margin:0 0 6px}
+.tree h3{font-size:26px;margin-bottom:14px}
+.gen{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.gen+.gen{margin-top:10px;padding-top:12px;border-top:1px dashed var(--rule)}
+.gl{flex:0 0 100%;font-size:14px;color:var(--soft)}
+.p{background:var(--bg);border:1px solid var(--rule);border-left:3px solid var(--gilt);padding:6px 10px;font-size:15px;line-height:1.35}
+.p small{display:block;color:var(--soft);font-size:13px}
+.refs p{font-size:16px;margin-bottom:12px}
+footer.end{padding:28px max(5vw,16px) 40px;max-width:1100px;margin:0 auto;color:var(--soft);font-size:14px}
+@media(max-width:760px){section.has-pic{grid-template-columns:minmax(0,1fr)}.side .frame{max-width:220px}}
+@media(max-width:600px){.hang{grid-template-columns:repeat(3,minmax(0,1fr))}.hang a:nth-child(n+4){grid-column:span 1}.hang .lab{font-size:13px}.hang .lab b{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="band wall">
+  <div class="wrap">
+    <div class="lang"><a href="index.html?lang=en" hreflang="en" lang="en">English</a><span>·</span><span>Français</span></div>
+    <h1>La famille Furtado</h1>
+    <p class="lede">Nouveaux-chrétiens de Lisbonne qui, après le tremblement de terre de 1755, revinrent ouvertement au judaïsme à Londres et s'installèrent à Saint-Esprit, près de Bayonne. Au fil des générations, ils furent des bienfaiteurs des communautés de Bayonne, de Bordeaux et de Paris.</p>
+    <p class="poster">L'arbre généalogique (affiche A1) : <a href="poster-fr.pdf">Français</a> · <a href="poster-en.pdf">English</a></p>
+    <div class="hang">
+      <a href="#joseph"><div class="frame"><img src="img/joseph.jpg" alt="Portrait de Joseph Furtado"></div><div class="lab"><b>Joseph</b>1757–1840</div></a>
+      <a href="#abraham"><div class="frame"><img src="img/abraham.jpg" alt="Portrait d'Abraham Furtado"></div><div class="lab"><b>Abraham</b>1756–1817</div></a>
+      <a href="#rachel"><div class="frame"><img src="img/rachel.jpg" alt="Portrait de Rachel Furtado"></div><div class="lab"><b>Rachel</b>1769–1842</div></a>
+      <a href="#cecile"><div class="frame"><img src="img/cecile.jpg" alt="Portrait de Cécile Furtado-Heine"></div><div class="lab"><b>Cécile</b>1821–1896</div></a>
+      <a href="#auguste"><div class="frame"><img src="img/auguste.jpg" alt="Portrait d'Auguste Furtado"></div><div class="lab"><b>Auguste</b>1797–1883</div></a>
+    </div>
+  </div>
+</header>
+
+<nav class="scroll" aria-label="Rubriques">
+  <a href="#joseph">Joseph</a><a href="#tree">Arbre généalogique</a><a href="#abraham">Abraham</a><a href="#rachel">Rachel</a><a href="#children">Les enfants</a><a href="#elie">Elie</a><a href="#cecile">Cécile</a><a href="#auguste">Auguste</a><a href="#more">Pour en savoir plus</a>
+</nav>
+
+<main class="band" style="padding-block:0">
+
+<section id="joseph" class="has-pic">
+  <figure class="side">
+    <div class="frame"><img src="img/joseph.jpg" alt="Portrait de Joseph Furtado, un homme âgé aux cheveux blancs portant une cravate blanche"></div>
+    <figcaption class="cap"><b>Joseph Furtado</b>Portrait exposé au mahJ, Paris. <i>Don de Marie-Claude Fabius</i></figcaption>
+  </figure>
+  <div>
+    <h2>Joseph Furtado</h2>
+    <p class="facts">Né à Saint-Esprit, le 22 décembre 1757<br>Mort à Bayonne, le 19 avril 1840</p>
+    <p>Joseph Furtado descendait, comme son frère aîné Abraham Furtado (connu pour avoir été l'un des grands émancipateurs des juifs d'Europe sous Napoléon, et pour avoir établi le système consistorial qui organisa le judaïsme français jusqu'en 1905), d'une famille de nouveaux-chrétiens (pratiquant publiquement le catholicisme) de Lisbonne.</p>
+    <p>Au moment du tremblement de terre de 1755, leur grand-père était l'un des principaux avocats de la capitale. Très peu après cette catastrophe, qui eut un retentissement dans toute l'Europe, leurs parents, Elie et Hana Furtado Ferro, mariés le 24 juillet 1755 à Porto, gagnèrent Londres. À l'abri de l'Inquisition, ils s'y remarièrent selon le rite sépharade le 3 juin 1756 (5 sivan 5516) à la synagogue sépharade de Bevis Marks.</p>
+    <p>Ils avaient quitté le Portugal pour Londres parce que, la famille ayant perdu une immense fortune dans cet événement fatal, leurs seules ressources étaient des fonds placés quelque temps auparavant à la Banque de Londres.</p>
+    <p>Hana était déjà enceinte au moment du tremblement de terre et y avait miraculeusement échappé. Elle mit Abraham au monde à Londres le 6 juillet 1756. Peu après, la famille Furtado Ferro s'installa dans la communauté de Saint-Esprit, près de Bayonne. Joseph y naquit le 22 décembre 1757, suivi d'Abigail le 17 mai 1763.</p>
+    <p>Il est établi que, pendant plusieurs générations, la famille Furtado joua un rôle important de bienfaitrice dans les communautés de Bayonne, puis de Bordeaux, et plus tard de Paris. Son frère Abraham, bien connu, a été étudié par ailleurs. Deux des fils de Joseph, Elie en 1860 et Auguste en 1851, furent décorés de la Légion d'honneur pour leurs services à leur communauté. Sa petite-fille, Cécile Furtado Heine (dont le buste orne l'Institut Pasteur), fut l'une des plus importantes philanthropes de France. On l'appelait « Madame le Bien » et, exploit rare pour une femme à l'époque, elle reçut elle aussi, en 1896, le grade d'officier de la Légion d'honneur.</p>
+    <p>Joseph s'intéressa de près à sa communauté. Pendant la Révolution, il fit partie du comité qui administrait Saint-Esprit et, par sa modération, contribua à préserver l'ordre et la paix dans la commune et parmi ses habitants. Il devint ensuite membre du corps des notables et prit part aux administrations successives chargées de diriger la communauté. Joseph Furtado, souvent appelé Furtado Jeune, fut nommé député des Basses-Pyrénées.</p>
+    <p>Pilier de sa communauté autant qu'homme de foi, Joseph était aussi un homme d'affaires distingué, connu et respecté. La maison Furtado Jeune avait des activités variées : ses comptes montrent qu'elle négociait l'or et l'argent, les devises, les grains, le bois et les armes. Il se retira des affaires en 1837, et la maison Furtado Jeune fut reprise par ses fils Auguste et Tibulle. Joseph était très proche de son frère Abraham et, comme lui, aspirait à être un homme éclairé et libéral de son temps.</p>
+  </div>
+</section>
+
+<section id="tree">
+  <div class="tree">
+    <h3>Arbre généalogique</h3>
+    <div class="gen"><span class="gl">Les parents</span><div class="p">Elie Furtado Ferro et Hana<small>mariés à Porto en 1755, puis de nouveau à Bevis Marks en 1756</small></div></div>
+    <div class="gen"><span class="gl">Leurs enfants</span><div class="p">Abraham<small>1756–1817</small></div><div class="p">Joseph et Rachel Lévy Recio<small>1757–1840 · 1769–1842</small></div><div class="p">Abigail<small>née en 1763</small></div></div>
+    <div class="gen"><span class="gl">Enfants de Joseph et Rachel</span><div class="p">Elie et Rose Fould<small>1796–1867 · 1791–1870</small></div><div class="p">Auguste<small>1797–1883</small></div><div class="p">Anne Emilie<small>1799–1875</small></div><div class="p">David Tibulle<small>1801–1875</small></div><div class="p">Esther Amadille<small>1803–1883</small></div></div>
+    <div class="gen"><span class="gl">Enfants d'Elie et Rose</span><div class="p">Joseph Paul<small>mort à 24 ans, dernier Furtado de sexe masculin</small></div><div class="p">Cécile Furtado-Heine<small>1821–1896</small></div></div>
+    <div class="gen"><span class="gl">Génération suivante</span><div class="p">Paule (Marguerite Laure Juliette)<small>1847–1903, fille de Joseph Paul, adoptée par Cécile</small></div></div>
+  </div>
+</section>
+
+<section id="abraham" class="has-pic">
+  <figure class="side">
+    <div class="frame"><img src="img/abraham.jpg" alt="Portrait d'Abraham Furtado en robe sombre à rabat blanc"></div>
+    <figcaption class="cap"><b>Abraham Furtado (1756–1817)</b>Portrait exposé au mahJ, Paris. <i>Don de Marie-Claude Fabius</i></figcaption>
+  </figure>
+  <div>
+    <h2>Abraham Furtado</h2>
+    <p>Son frère Abraham, plus célèbre, représenta la Gironde à l'Assemblée des notables juifs de l'Empire français et du Royaume d'Italie, convoquée à Paris (1806–1807) par Napoléon pour s'informer des véritables doctrines du judaïsme. Abraham fut élu président de cette assemblée le 26 juillet 1806 et le resta jusqu'à sa clôture, le 6 avril 1807.</p>
+    <p>Une rue de Bordeaux porte son nom.</p>
+  </div>
+</section>
+
+<section id="rachel" class="has-pic">
+  <figure class="side">
+    <div class="frame"><img src="img/rachel.jpg" alt="Portrait de Rachel Furtado en bonnet de dentelle à rubans bleus"></div>
+    <figcaption class="cap"><b>Rachel Furtado, née Rachel Lévy Recio (1769–1842)</b>Portrait exposé au mahJ, Paris. <i>Don de Marie-Claude Fabius</i></figcaption>
+  </figure>
+  <div>
+    <h2>Rachel Furtado</h2>
+    <p>Joseph Furtado et son épouse Rachel (née Lévy Recio, 1769–1842) eurent cinq enfants :</p>
+    <ul class="kids">
+      <li>Elie (1796–1867)</li>
+      <li>Auguste (1797–1883)</li>
+      <li>Anne Emilie (1799–1875)</li>
+      <li>David Tibulle, dit Tibulle (1801–1875)</li>
+      <li>Esther Amadille (1803–1883)</li>
+    </ul>
+    <p>Rachel descendait d'une famille de savants. Son grand-père était qualifié de « rebby » (rabbin) et de « parnas ». Les parnassim étaient les chefs de la nation juive au XVIIIe siècle.</p>
+  </div>
+</section>
+
+<section id="children">
+  <div>
+    <h2>L'éducation des enfants</h2>
+    <p>Joseph voulut donner à ses enfants une éducation et une instruction conformes aux idées que le nouveau siècle faisait naître dans les esprits ouverts. Sur le conseil de son frère, il fit venir le savant alsacien Moïse Ensheim. Ensheim était un ami proche d'Abraham Furtado et de l'abbé Grégoire, à qui il fournit des documents pour sa défense des juifs devant l'Assemblée constituante. Son influence au sein de la famille Furtado ne saurait être surestimée. Moïse Ensheim fut accueilli comme un membre de la famille et, après avoir éduqué les enfants Furtado, il resta parmi eux, chéri et respecté de tous jusqu'à la fin de ses jours, qui survint à l'âge de 89 ans, le 9 avril 1839.</p>
+    <p>L'esprit éclairé et libéral de Joseph ne se manifesta pas seulement dans l'éducation de ses enfants. Lorsqu'il fallut marier son fils aîné Elie, on lui proposa une charmante jeune femme, Mademoiselle Rose Fould, d'origine alsacienne. Après avoir réfléchi à l'honorabilité de son père, il écarta les préjugés de certains de ses coreligionnaires et accepta ce que certains appelaient encore, en 1820, une « mésalliance ».</p>
+    <p>Il n'eut jamais à regretter son choix. Elie entra dans une famille jouissant d'une grande réputation d'honorabilité, qui, sous la monarchie de Juillet puis sous l'Empire, s'éleva aux plus hauts rangs et obtint tous les honneurs liés aux fonctions auxquelles plusieurs de ses membres furent successivement appelés. Ainsi, parmi les frères de Rose : Benoît Fould fut député sous Louis-Philippe, et Achille Fould, député des Hautes-Pyrénées, devint un proche confident de Napoléon III, d'abord comme ministre des Finances, puis longtemps comme ministre d'État.</p>
+  </div>
+</section>
+
+<section id="elie">
+  <div>
+    <h2>Elie Furtado (1796–1867)</h2>
+    <p>Elie Furtado était le fils aîné de Joseph et était parti travailler à Paris. Il fut associé de la banque Fould, Fould et Oppenheim. Il fut placé à la tête de la municipalité de Rocquencourt après la mort de son beau-père et en fut nommé maire.</p>
+    <p>En 1846, lorsque le consistoire de Saint-Esprit et de Bayonne dut élire son représentant à Paris, le collège des notables le choisit pour siéger au consistoire central.</p>
+    <p>En 1860, la décoration de chevalier de la Légion d'honneur récompensa les divers services qu'il avait rendus. Elie et son épouse, Rose Fould, étaient bien connus pour leur esprit charitable. Madame Fould avait transformé sa demeure, le château de Rocquencourt, en centre hospitalier.</p>
+    <p>Elie Furtado et Rose Fould (1791–1870) eurent deux enfants :</p>
+    <p>Joseph Paul, mort malheureusement à l'âge de 24 ans, fut le dernier à porter le nom de Furtado. Il laissa une fille, Marguerite Laure Juliette, dite Paule (1847–1903), qui fut adoptée par sa tante Cécile. Paule épousa en 1866 Michel-Aloys Ney, duc d'Elchingen, puis Victor Masséna, duc de Rivoli.</p>
+    <p>Et Cécile, née en 1821.</p>
+  </div>
+</section>
+
+<section id="cecile" class="has-pic">
+  <figure class="side">
+    <div class="frame"><img src="img/cecile.jpg" alt="Portrait de Cécile Furtado-Heine en robe sombre et étole de fourrure"></div>
+    <figcaption class="cap"><b>Cécile Furtado-Heine, née Cécile Charlotte Furtado-Fould (1821–1896)</b></figcaption>
+  </figure>
+  <div>
+    <h2>Cécile Furtado-Heine</h2>
+    <p>De l'union d'un Portugais et d'une Alsacienne naquit Cécile. Elle devint Furtado-Heine par son mariage en 1838, et ses bonnes œuvres pour la France sont bien connues.</p>
+    <p>En 1865, à la mort de son mari, le banquier hambourgeois Karl Heine, Cécile revint vivre à Paris. Elle consacra une grande partie de sa fortune à des œuvres charitables.</p>
+    <p>En 1884, elle ouvrit à Montrouge un dispensaire moderne, déclaré d'utilité publique par décret du 27 avril 1886. Entre 1884 et 1899, le dispensaire Furtado-Heine assura 879 014 consultations pour le traitement des maladies des filles et des garçons pauvres de toutes religions. À l'Exposition universelle de 1900, il obtint la médaille d'or.</p>
+    <p>En 1886, elle participa à la fondation de l'Institut Pasteur, en donnant 60 000 francs lors de la première collecte.</p>
+    <p>Grande patriote, elle offrit en 1895 sa villa de Nice, située sur la promenade des Anglais, à l'armée, pour y loger les officiers convalescents revenant de Madagascar.</p>
+    <p>En 1896, Cécile fonda une seconde œuvre charitable consacrée aux enfants en établissant une crèche rue Jacquier, aussitôt reconnue d'utilité publique.</p>
+    <p>Cécile n'oublia pas ses coreligionnaires. Elle soutint plusieurs œuvres charitables juives et contribua à la construction de nouvelles synagogues en France et en Belgique. La plus belle est celle de Versailles, où deux plaques de marbre rouge rendent hommage à sa fondatrice, en français et en hébreu.</p>
+    <p>Cécile aida autant de personnes qu'elle le put, par son argent, son énergie créatrice et son efficacité : les aveugles, les sourds, les enfants et les pauvres de toutes religions. À sa mort, des enfants bordaient les rues de Paris lors du cortège funèbre. Le Petit Journal (illustration en première page) rapporta qu'elle recevait la Légion d'honneur des mains du ministre de l'Intérieur, M. Barthou, et écrivit : « La France s'honore en ce moment en honorant la femme qu'il a si justement appelée une grande patriote ».</p>
+    <p>Une rue de Paris porte son nom.</p>
+  </div>
+</section>
+
+<section id="auguste" class="has-pic">
+  <figure class="side">
+    <div class="frame"><img src="img/auguste.jpg" alt="Portrait d'Auguste Furtado en manteau sombre et cravate blanche"></div>
+    <figcaption class="cap"><b>Auguste Furtado (1797–1883)</b>Portrait exposé au Musée Basque, Bayonne. <i>Don de Marie-Claude Fabius</i></figcaption>
+  </figure>
+  <div>
+    <h2>Auguste Furtado</h2>
+    <p>Auguste, second fils de Joseph, considéra les traditions de son père comme un héritage et s'engagea très tôt dans la vie administrative de la communauté juive de Saint-Esprit et dans la vie publique de la ville de Bayonne, ainsi que dans les affaires de son père, qu'il développa par son énergie, son initiative et sa persévérance.</p>
+    <p>Il fut président du consistoire israélite depuis sa fondation, en 1846, jusqu'à sa mort. Membre du conseil municipal dès 1831, il fut deux fois maire de Bayonne, et se distingua de façon mémorable en donnant la somme nécessaire à l'achat du terrain de Marracq, assurant ainsi la fondation du lycée.</p>
+    <p>Il fut membre, puis vice-président, de la Chambre de commerce et, dès sa création en 1859, nommé membre du conseil d'administration de la succursale locale de la Banque de France.</p>
+    <p>Il fut fait chevalier de la Légion d'honneur en 1851, puis officier d'Académie et de l'Instruction publique en 1879. L'Académie française créa en 1895 un prix à son nom, le prix de littérature Auguste Furtado.</p>
+    <blockquote>« La réserve et la modestie étaient le fond de son caractère, la marque de cette nature d'élite dévouée aux siens et à tous. Esprit fin et délicat, homme d'étude et de bon conseil, il cachait sous une réserve correcte et digne un cœur ouvert à toutes les aspirations généreuses. »<footer>Extrait du journal l'Avenir, quotidien de Bayonne.</footer></blockquote>
+  </div>
+</section>
+
+<section id="more" class="refs">
+  <div>
+    <h2>Pour en savoir plus</h2>
+    <p><i>Histoire des Juifs de Bayonne</i>, par Henri Leon, Laffitte Reprints (Marseille), 1976</p>
+    <p><i>Les Juifs de Bayonne 1492–1992</i>, Musée Basque de la ville de Bayonne, SAI, 1992</p>
+    <p><i>Salomon, Rebecca, Numa, Chevalier et autres Bayonnais</i>, par Anne Oukhemanou, Éditions Atlantica (Biarritz), 2008</p>
+    <p><i>Une élite parisienne, les familles de la grande bourgeoisie juive 1870–1939</i>, par Cyril Grange, CNRS Éditions</p>
+    <p><i>Juifs et Judaïsme à Bordeaux</i>, par Gérard Nahon, Éditions du Seuil, 2003</p>
+    <p>« Mme Furtado-Heine », <i>Archives israélites</i>, hebdomadaire, n° 51, jeudi 17 décembre 1896</p>
+    <p><i>La synagogue de Versailles</i>, rédigé pour son 120e anniversaire, par Sam Ouazan, Brigitte Lévy, Colette Bismuth-Jarrasse et Dominique Jarrasse, SARL IRPS (Bordeaux), 2006</p>
+    <p>« Lettre à un ami… », document daté du 12 octobre 1784, collection Pascal Themanlys</p>
+    <p>Les papiers et documents d'Abraham Furtado ont été déposés en avril 1987 par l'Institut Alain de Rothschild à la bibliothèque de l'Alliance israélite universelle, à Paris.</p>
+  </div>
+</section>
+</main>
+<footer class="end">Les portraits de Joseph, d'Abraham et de Rachel Furtado sont exposés au mahJ (Musée d'art et d'histoire du Judaïsme), Paris ; celui d'Auguste Furtado au Musée Basque, Bayonne.</footer>
+</body>
+</html>
